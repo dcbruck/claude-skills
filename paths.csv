@@ -218,3 +218,13 @@ snapshot,path,count,uniques
 2026-12-13,/dcbruck/claude-skills/tree/main/skills,5,2
 2026-12-13,/dcbruck/claude-skills/tree/main/skills/blindspot,4,1
 2026-12-13,/dcbruck/claude-skills/tree/main/skills/ghost,3,1
+2026-12-14,/dcbruck/claude-skills,10,7
+2026-12-14,/dcbruck/claude-skills/blob/main/skills/blindspot,2,1
+2026-12-14,/dcbruck/claude-skills/blob/main/skills/blindspot/README.md,2,1
+2026-12-14,/dcbruck/claude-skills/blob/main/skills/domainjack,3,1
+2026-12-14,/dcbruck/claude-skills/blob/main/skills/domainjack/README.md,4,1
+2026-12-14,/dcbruck/claude-skills/blob/main/skills/ghost/SKILL.md,2,2
+2026-12-14,/dcbruck/claude-skills/tree/main,3,3
+2026-12-14,/dcbruck/claude-skills/tree/main/skills,5,2
+2026-12-14,/dcbruck/claude-skills/tree/main/skills/blindspot,4,1
+2026-12-14,/dcbruck/claude-skills/tree/main/skills/ghost,3,1
