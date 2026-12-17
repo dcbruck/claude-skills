@@ -1,8 +1,8 @@
 # Traffic archive for dcbruck/claude-skills
 
-Last updated 2026-12-16.
+Last updated 2026-12-17.
 
-**Clones since 2026-11-05:** 1755. Each `claude plugin marketplace add` is one clone.
+**Clones since 2026-11-05:** 1759. Each `claude plugin marketplace add` is one clone.
 **Views since 2026-11-05:** 106.
 
 Daily uniques are kept in the CSVs. They can't be added across days, because the same person counts once per day.
@@ -31,7 +31,9 @@ Daily uniques are kept in the CSVs. They can't be added across days, because the
 
 | Skill | Views |
 |---|---|
-| blindspot | 8 |
-| domainjack | 7 |
+| domainjack | 6 |
+| blindspot | 4 |
 | ghost | 3 |
 | beastmode | 2 |
+| triage | 2 |
+| redline | 1 |
